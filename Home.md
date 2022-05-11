@@ -1,3 +1,3 @@
-Welcome to the AbyssCraft wiki!
+# Welcome to the AbyssCraft wiki!
 
 Install Guide goes here
